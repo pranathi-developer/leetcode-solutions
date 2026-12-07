@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0441-arranging-coins) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/pranathi-developer/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Hash Table
 |  |
 | ------- |

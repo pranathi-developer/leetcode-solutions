@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/pranathi-developer/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/pranathi-developer/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/pranathi-developer/leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/pranathi-developer/leetcode-solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
